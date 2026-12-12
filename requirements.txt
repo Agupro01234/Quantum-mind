@@ -1,0 +1,12 @@
+streamlit
+streamlit-extras
+pandas
+numpy
+plotly
+scipy
+sympy
+python-dotenv
+bcrypt
+sqlalchemy
+psycopg2-binary
+openai
