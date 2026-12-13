@@ -61,3 +61,4 @@ class QuantumCommunity:
 
 
 community = QuantumCommunity()
+community_manager = community
