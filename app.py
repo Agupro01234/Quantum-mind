@@ -1,9 +1,6 @@
 import streamlit as st
 from pathlib import Path
 
-# -----------------------------
-# PAGE CONFIGURATION
-# -----------------------------
 st.set_page_config(
     page_title="QuantumMind QuantumSpace",
     page_icon="⚛️",
@@ -11,9 +8,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# -----------------------------
-# CUSTOM STYLING
-# -----------------------------
+# Custom styling
 st.markdown("""
 <style>
 .stApp {
@@ -66,24 +61,60 @@ h1, h2, h3 {
 </style>
 """, unsafe_allow_html=True)
 
-# -----------------------------
-# SIDEBAR
-# -----------------------------
-with st.sidebar:
-    st.markdown("## ⚛️ QuantumMind")
-    st.caption("QUANTUMSPACE")
-    st.divider()
 
-    st.markdown("### Navigation")
-    st.write("Use the pages on the left to explore QuantumMind.")
+# Page navigation
+home = st.Page("app.py", title="Home", icon="🏠", default=True)
 
-    st.divider()
-    st.caption("Private Research Environment")
-    st.caption("Version 1.0")
+research = st.Page(
+    "pages/1_Research_Lab.py",
+    title="Research Lab",
+    icon="🔬"
+)
 
-# -----------------------------
-# HOME PAGE
-# -----------------------------
+assistant = st.Page(
+    "pages/2_AI_Assistant.py",
+    title="AI Assistant",
+    icon="🧠"
+)
+
+library = st.Page(
+    "pages/3_Quantum_Library.py",
+    title="Quantum Library",
+    icon="📚"
+)
+
+account = st.Page(
+    "pages/4_My_Account.py",
+    title="My Account",
+    icon="👤"
+)
+
+community = st.Page(
+    "pages/5_Private_Community.py",
+    title="Private Community",
+    icon="🌐"
+)
+
+settings = st.Page(
+    "pages/6_Settings.py",
+    title="Settings",
+    icon="⚙️"
+)
+
+navigation = st.navigation([
+    home,
+    research,
+    assistant,
+    library,
+    account,
+    community,
+    settings
+])
+
+navigation.run()
+
+
+# Home page content
 st.markdown("""
 <div class="hero">
     <h1>QUANTUMMIND</h1>
