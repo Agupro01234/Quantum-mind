@@ -68,3 +68,4 @@ class UserProfiles:
 
 
 profiles = UserProfiles()
+user_profiles = profiles
